@@ -9,7 +9,6 @@ binder_call(platform_app, hal_camera_default)
 binder_call(platform_app, vendor_hal_camerapostproc_xiaomi)
 
 # Allow to read camera props
-get_prop(platform_app, vendor_camera_prop)
 get_prop(platform_app, vendor_camera_sensor_prop)
 
 allow platform_app cgroup:file r_file_perms;
