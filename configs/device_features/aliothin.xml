@@ -414,7 +414,7 @@
     <!--whether camera support HFR video mode-->
     <bool name="support_video_hfr_mode">false</bool>
     <!--whether camera support superresolution mode-->
-    <bool name="support_super_resolution">true</bool>
+    <bool name="support_super_resolution">false</bool>
     <!--whether camera support front flash-->
     <bool name="support_front_flash">true</bool>
     <!--whether support psensor in pocket mode (true by default)-->
