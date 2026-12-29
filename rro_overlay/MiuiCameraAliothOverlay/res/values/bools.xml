@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: The LineageOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <!-- Ultra-wide LDC uses proprietary Adreno OpenCL shaders unavailable on
+         mainline Mesa/Turnip, causing a solid green 0.6x photo preview when
+         enabled. Default it off so 0.6x works out of the box. -->
+    <bool name="pref_camera_ultra_wide_ldc_default">false</bool>
+</resources>
