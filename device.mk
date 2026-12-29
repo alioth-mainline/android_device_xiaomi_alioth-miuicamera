@@ -39,4 +39,8 @@ PRODUCT_COPY_FILES += \
 PRODUCT_PACKAGES += \
     MiuiCameraAliothOverlay
 
+# MIUI mod_device identifier matching stock POCO F3 global ROM
+PRODUCT_PRODUCT_PROPERTIES += \
+    ro.product.mod_device=alioth_global
+
 
