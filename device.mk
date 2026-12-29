@@ -7,9 +7,6 @@
 # Inherit from the proprietary version
 $(call inherit-product, vendor/xiaomi/alioth-miuicamera/alioth-miuicamera-vendor.mk)
 
-# Qualcomm gralloc module used by CamX for internal camera buffers
-PRODUCT_PACKAGES += gralloc.qcom
-
 # Public libraries
 PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/configs/public.libraries-xiaomi.txt:$(TARGET_COPY_OUT_SYSTEM)/etc/public.libraries-xiaomi.txt
@@ -35,6 +32,7 @@ PRODUCT_COPY_FILES += \
 # Device features
 PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/configs/device_features/alioth.xml:$(TARGET_COPY_OUT_PRODUCT)/etc/device_features/alioth.xml \
+    $(LOCAL_PATH)/configs/device_features/alioth.xml:$(TARGET_COPY_OUT_PRODUCT)/etc/device_features/alioth_mainline.xml \
     $(LOCAL_PATH)/configs/device_features/aliothin.xml:$(TARGET_COPY_OUT_PRODUCT)/etc/device_features/aliothin.xml
 
 # RRO Overlays
